@@ -1,45 +1,174 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-    <script type="text/javascript" src="https://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML"></script>
-    <head>
-        <meta charset="utf-8">
-        <meta http-equiv="x-ua-compatible" content="ie=edge">
-        <meta http-equiv="cache-control" content="max-age=0">
-        <meta http-equiv="cache-control" content="no-cache">        
-        <meta name="viewport" content="width=device-width, initial-scale=1">
-        <title>Blog Abs - Home</title>
-        <link rel="stylesheet" href="./assets/fontawesome/css/all.css" />
-        <link rel="stylesheet" href="./css/default.css" />
-        <link rel="stylesheet" href="./css/syntax.css" />
-    </head>
-    <body>
-        <header>
-            <div class="logo">
-                <a href=".">Blog Abs</a>
-            </div>
-            <nav>
-                <a href="."><i class="fa-solid fa-house"></i></a>
-                <a href="./about.html"><i class="fa-solid fa-circle-question"></i></a>
-                <a href="./archive.html"><i class="fa-solid fa-box-open"></i></a>
-            </nav>
-        </header>
-        <main role="main"> 
-            <h1>Home</h1>
-            <p><img src="./images/ICON.jpg#logo" /></p>
-            <h2 id="posts">Posts</h2>
-            <h3 id="overview-of-subjects">Overview of subjects</h3>
-            <ul>
-            <li><a href="posts/real-analysis.html">Real
-            Analysis</a></li>
-            <li><a href="posts/differential-geometry.html">Differential
-            Geometry</a></li>
-            </ul>        </main>
-        <footer>
-            <nav>
-                <a href="."><i class="fa-solid fa-house"></i></a>
-                <a href="./about.html"><i class="fa-solid fa-circle-question"></i></a>
-                <a href="./archive.html"><i class="fa-solid fa-box-open"></i></a>
-            </nav>
-        </footer>
-    </body>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Junho Lee</title>
+  <meta name="description" content="Junho Lee is a Ph.D. student at Seoul National University working on fully homomorphic encryption, with a focus on CKKS.">
+  <meta name="author" content="Junho Lee">
+  <meta property="og:title" content="Junho Lee">
+  <meta property="og:description" content="Ph.D. student at Seoul National University working on fully homomorphic encryption.">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="#top">Junho Lee</a>
+      <nav aria-label="Sections">
+        <a href="#research">Research</a>
+        <a href="#publications">Publications</a>
+        <a href="#experience">Experience</a>
+        <a href="#teaching">Teaching</a>
+        <a href="notes.html">Notes</a>
+        <a href="assets/Junho-Lee-CV.pdf">CV</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <section id="top" class="intro">
+      <h1>Junho Lee <span class="native" lang="ko">이준호</span></h1>
+      <p class="role">
+        Ph.D. student, Department of Mathematical Sciences, Seoul National University
+      </p>
+      <p>
+        I work on fully homomorphic encryption in the
+        Cryptography Lab at Seoul National University,
+        advised by Prof. Jung Hee Cheon. Most of my work is on CKKS: making bootstrapping
+        and encrypted matrix multiplication faster, and making encrypted arithmetic more precise.
+      </p>
+      <p>
+        Before cryptography I worked on knot theory and group theory. I am also interested in
+        cryptographic protocols built on FHE and in the algebraic number theory behind lattice problems.
+      </p>
+      <ul class="links">
+        <li><a href="mailto:abab9579@snu.ac.kr">abab9579@snu.ac.kr</a></li>
+        <li><a href="https://github.com/Abastro">GitHub</a></li>
+        <li><a href="assets/Junho-Lee-CV.pdf">CV (PDF)</a></li>
+      </ul>
+    </section>
+
+    <section id="research">
+      <h2>Research interests</h2>
+      <ul class="plain">
+        <li>Fully homomorphic encryption, with a focus on CKKS: bootstrapping, encrypted matrix multiplication, and high-precision arithmetic.</li>
+        <li>Cryptographic protocols built on FHE.</li>
+        <li>The algebraic number theory behind lattice problems.</li>
+      </ul>
+    </section>
+
+    <section id="publications">
+      <h2>Publications</h2>
+      <p class="note">Authors are listed alphabetically, as is the convention in cryptography and mathematics.</p>
+
+      <h3>Conference papers</h3>
+      <ol class="pubs">
+        <li>
+          <a class="title" href="https://eprint.iacr.org/2026/3239">Fast Batch Bootstrapping in CKKS</a>
+          <span class="authors">Jung Hee Cheon, Minsik Kang, <strong>Junho Lee</strong></span>
+          <span class="venue"><span class="badge">ASIACRYPT 2026</span> <a href="https://eprint.iacr.org/2026/3239">ePrint 2026/3239</a></span>
+          <p class="summary">At full batch size, the whole linear transform of CoeffToSlot becomes an integer FFT, which gives 9.74× faster CoeffToSlot and 2.65× faster amortized bootstrapping than prior work. Also the first batch bootstrapping framework for general multivariate cyclotomic rings.</p>
+        </li>
+        <li>
+          <a class="title" href="https://eprint.iacr.org/2025/1957">Fast Batch Matrix Multiplication in Ciphertexts</a>
+          <span class="authors">Jung Hee Cheon, Minsik Kang, <strong>Junho Lee</strong></span>
+          <span class="venue"><span class="badge">CRYPTO 2026</span> <a href="https://eprint.iacr.org/2025/1957">ePrint 2025/1957</a> · co-corresponding author</span>
+          <p class="summary">Reduces batch encrypted matrix multiplication in CKKS to batch plaintext matrix multiplication. On 128 batches of 64 × 64 matrices this is 240× faster for plaintext-ciphertext and 52× faster for ciphertext-ciphertext multiplication.</p>
+        </li>
+      </ol>
+
+      <h3>Preprints</h3>
+      <ol class="pubs">
+        <li>
+          <a class="title" href="https://arxiv.org/abs/2611.32157">Encrypted Fixed-Point Multiplication in Quasilinear Complexity</a>
+          <span class="authors">Jung Hee Cheon, <strong>Junho Lee</strong></span>
+          <span class="venue">2026 · <a href="https://arxiv.org/abs/2611.32157">arXiv:2611.32157</a></span>
+          <p class="summary">Encodes n-bit fixed-point numbers in polynomials of degree O(n / log n) and shapes the error, giving O(n log n) encrypted multiplication in CKKS, with bootstrapping.</p>
+        </li>
+        <li>
+          <a class="title" href="https://eprint.iacr.org/2026/2809">Pastel: Single Secret Leader Election with Private Weights</a>
+          <span class="authors">Jung Hee Cheon, Kevin Choi, Intak Hwang, Jaehee Kang, Alireza Kavousi, <strong>Junho Lee</strong>, Yongdong Yeo</span>
+          <span class="venue">2026 · <a href="https://eprint.iacr.org/2026/2809">ePrint 2026/2809</a></span>
+          <p class="summary">The first single secret leader election protocol with private stake weights. Maliciously secure, with implemented zero-knowledge proofs, and post-quantum.</p>
+        </li>
+        <li>
+          <a class="title" href="https://eprint.iacr.org/2026/2531">High-Precision CKKS with Focal Units</a>
+          <span class="authors">Jung Hee Cheon, <strong>Junho Lee</strong></span>
+          <span class="venue">2026 · <a href="https://eprint.iacr.org/2026/2531">ePrint 2026/2531</a></span>
+          <p class="summary">Focused CKKS trades unused SIMD slots for precision using cyclotomic units: using 1/k of the slots gives about k times the bits of precision at the same scaling factor, with a tailored bootstrapping.</p>
+        </li>
+        <li>
+          <a class="title" href="https://eprint.iacr.org/2026/853">Faster Bootstrapping for Fully Homomorphic Encryption over Mixed-Radix Cyclotomic Ring</a>
+          <span class="authors">Jung Hee Cheon, Seungwan Hong, Minsik Kang, Jonghyun Kim, Taeseong Kim, Changmin Lee, <strong>Junho Lee</strong></span>
+          <span class="venue">2026 · <a href="https://eprint.iacr.org/2026/853">ePrint 2026/853</a></span>
+          <p class="summary">The first practical end-to-end CKKS over a mixed-radix (2 and 3) cyclotomic ring, with a homomorphic radix-3 FFT for bootstrapping. Up to 5.31× faster CoeffToSlot and 2.96× faster full bootstrapping, amortized.</p>
+        </li>
+        <li>
+          <a class="title" href="https://arxiv.org/abs/2406.11378">Non-freeness of parabolic two-generator groups</a>
+          <span class="authors">Philip Choi, Kyeonghee Jo, Hyuk Kim, <strong>Junho Lee</strong></span>
+          <span class="venue">2024 · <a href="https://arxiv.org/abs/2406.11378">arXiv:2406.11378</a> · group theory, geometric topology</span>
+          <p class="summary">Characterizes when two-parabolic-generator subgroups of SL(2, ℂ) are non-free, with an algorithm built on continuants and continued fractions.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section id="experience">
+      <h2>Experience and education</h2>
+      <dl class="timeline">
+        <div>
+          <dt>Mar 2025 – present</dt>
+          <dd><strong>Graduate researcher</strong>, Cryptography Lab, Seoul National University<br>
+            <span class="muted">Fully homomorphic encryption. Advisor: Prof. Jung Hee Cheon.</span></dd>
+        </div>
+        <div>
+          <dt>2023 – Feb 2025</dt>
+          <dd><strong>Research assistant</strong>, knot theory group, Seoul National University</dd>
+        </div>
+        <div>
+          <dt>Mar 2023 – present</dt>
+          <dd><strong>Seoul National University</strong><br>
+            <span class="muted">Integrated M.S./Ph.D. program, Department of Mathematical Sciences.</span></dd>
+        </div>
+        <div>
+          <dt>Mar 2016 – Feb 2023</dt>
+          <dd><strong>KAIST</strong><br>
+            <span class="muted">B.S. in Mathematical Sciences, double major in Computing. Includes two years of leave for mandatory military service.</span></dd>
+        </div>
+        <div>
+          <dt>Mar 2013 – Feb 2016</dt>
+          <dd><strong>Seoul Science High School</strong></dd>
+        </div>
+      </dl>
+    </section>
+
+    <section id="teaching">
+      <h2>Teaching</h2>
+      <p class="note">Teaching assistant, Department of Mathematical Sciences, Seoul National University.</p>
+      <dl class="timeline">
+        <div><dt>Spring 2026</dt><dd>Number Theory</dd></div>
+        <div><dt>Fall 2025</dt><dd>Integral Calculus Practice 2 <span class="muted">(recitation)</span></dd></div>
+        <div><dt>Spring 2025</dt><dd>Integral Calculus Practice 1 <span class="muted">(recitation)</span></dd></div>
+        <div><dt>Fall 2024</dt><dd>Honors Calculus Practice 2 <span class="muted">(recitation)</span></dd></div>
+        <div><dt>Spring 2023</dt><dd>Calculus Practice 1 <span class="muted">(recitation)</span></dd></div>
+      </dl>
+    </section>
+
+    <section id="more">
+      <h2>Honors and skills</h2>
+      <ul class="plain">
+        <li>Gold Medal, Korean Mathematical Olympiad (KMO), 2014</li>
+        <li>Silver Medal, International Astronomy Olympiad (IAO), 2014</li>
+        <li><strong>Programming:</strong> C, C++, Go, Python, Haskell, Java, Coq (Rocq), Mathematica</li>
+        <li><strong>FHE libraries:</strong> HEaaN (C++), Lattigo (Go)</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="wrap site-footer">
+    <p>© 2026 Junho Lee · <a href="mailto:abab9579@snu.ac.kr">abab9579@snu.ac.kr</a></p>
+  </footer>
+</body>
 </html>
